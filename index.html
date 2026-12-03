@@ -60,7 +60,8 @@
       }
       .stores { margin-top: 14px; font-size: 15px; color: var(--muted); }
       .about { max-width: 520px; margin: 36px auto 0; font-size: 16px; line-height: 1.6; color: var(--muted); }
-      footer { padding: 24px; text-align: center; font-size: 13px; color: #94a3b8; }
+      footer { padding: 24px; text-align: center; font-size: 13px; color: #94a3b8; line-height: 1.8; }
+      footer a { color: #64748b; }
     </style>
   </head>
   <body>
@@ -75,7 +76,12 @@
         photo and car at the gate — so every child goes home with the right person.
       </p>
     </main>
-    <footer>© <span id="y">2026</span> Student Pick Up</footer>
+    <footer>
+      © <span id="y">2026</span> STUDENT PICKUP COMPANY LIMITED ·
+      <a href="privacy/">Privacy</a> · <a href="support/">Support</a> ·
+      <a href="delete-account/">Delete account</a> ·
+      <a href="mailto:support@studentpickup.app">support@studentpickup.app</a>
+    </footer>
     <script>
       document.getElementById("y").textContent = new Date().getFullYear();
     </script>
